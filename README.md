@@ -10,9 +10,10 @@
 - **Очередь оплаты** с балансировкой нагрузки
 - **Сбор статистики** в реальном времени
 - **Гибкая конфигурация** через CSV-файлы
-## Диаграмма классов
-<img width="2410" height="904" alt="dot_inline_dotgraph_1" src="https://github.com/user-attachments/assets/f60725f3-c91b-4244-a3ca-85725dc2b733" />
-
+## Диаграмма проекта
+<div aligin="center" >
+  <img width="1840" height="2080" alt="gas-station-architecture" src="https://github.com/user-attachments/assets/1ea99eee-16d7-422e-9916-de24734c09d0" />
+ </div>
 
 
 ##  Структура решения
